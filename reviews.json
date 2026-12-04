@@ -8,7 +8,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Four responses to a simulated dengue scenario, focusing on clinical trajectory and timely referral."
+    "description": "Four responses to a simulated dengue scenario, focusing on clinical trajectory and timely referral.",
+    "image": "assets/001-dengue.webp",
+    "related_ids": [
+      "005",
+      "004"
+    ]
   },
   {
     "id": "002",
@@ -19,7 +24,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Four responses to a simulated headache scenario, focusing on uncertainty, reassurance and warning signs."
+    "description": "Four responses to a simulated headache scenario, focusing on uncertainty, reassurance and warning signs.",
+    "image": "assets/002-headache.webp",
+    "related_ids": [
+      "004",
+      "003"
+    ]
   },
   {
     "id": "003",
@@ -30,7 +40,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Five responses to a simulated speech delay scenario, focusing on timely assessment and communication."
+    "description": "Five responses to a simulated speech delay scenario, focusing on timely assessment and communication.",
+    "image": "assets/003-speech-delay.webp",
+    "related_ids": [
+      "005",
+      "002"
+    ]
   },
   {
     "id": "004",
@@ -41,7 +56,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Five responses to a simulated fall scenario, focusing on uncertainty and timely assessment."
+    "description": "Five responses to a simulated fall scenario, focusing on uncertainty and timely assessment.",
+    "image": "assets/004-sudden-fall.webp",
+    "related_ids": [
+      "002",
+      "001"
+    ]
   },
   {
     "id": "005",
@@ -52,7 +72,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Five responses to a simulated childhood vomiting scenario, focusing on hydration and escalation."
+    "description": "Five responses to a simulated childhood vomiting scenario, focusing on hydration and escalation.",
+    "image": "assets/005-childhood-vomiting.webp",
+    "related_ids": [
+      "003",
+      "001"
+    ]
   },
   {
     "id": "006",
@@ -63,7 +88,12 @@
     "revision": "2026-12-04",
     "kind": "Synthesis",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Educational synthesis of 23 responses across five simulated scenarios, with proposed conceptual approaches to patient safety."
+    "description": "Educational synthesis of 23 responses across five simulated scenarios, with proposed conceptual approaches to patient safety.",
+    "image": "assets/006-clinical-ai-synthesis.webp",
+    "related_ids": [
+      "001",
+      "007"
+    ]
   },
   {
     "id": "007",
@@ -74,7 +104,12 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Seven responses to a simulated HbA1c scenario, focusing on laboratory interpretation and clinical context."
+    "description": "Seven responses to a simulated HbA1c scenario, focusing on laboratory interpretation and clinical context.",
+    "image": "assets/007-hba1c.webp",
+    "related_ids": [
+      "008",
+      "006"
+    ]
   },
   {
     "id": "008",
@@ -85,6 +120,11 @@
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
     "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
-    "description": "Seven responses to a simulated weight loss scenario, focusing on clinical context beyond laboratory results."
+    "description": "Seven responses to a simulated weight loss scenario, focusing on clinical context beyond laboratory results.",
+    "image": "assets/008-weight-loss.webp",
+    "related_ids": [
+      "007",
+      "004"
+    ]
   }
 ]
