@@ -26,3 +26,11 @@
 .visual-v2 :is(.page-hero,.hero,.visual-hero) :is(p:not(.eyebrow):not(.kicker),.lead){color:#304f5e!important;opacity:1!important}
 .visual-v2 .section.dark :is(.card,.feature,.domain,.editorial-card) :is(h2,h3,p,li){color:#173846!important}
 @media(max-width:760px){.visual-v2 .page-hero h1{font-size:clamp(1.85rem,7vw,2.55rem)!important}}
+
+/* V2.3: dark editorial panel and light CTA contrast. */
+.visual-v2 .section.dark .editorial-card{background:#204b59;color:#e8f5f5!important}
+.visual-v2 .section.dark .editorial-card :is(h2,h3,p,li){color:#e8f5f5!important}
+.visual-v2 .section.dark .editorial-card .small-label,.visual-v2 .section.dark .editorial-card a{color:#b8f2e9!important}
+.visual-v2 .section.dark a.button.light{background:#79e4d7!important;color:#103b4b!important;border-color:#79e4d7!important}
+.visual-v2 .section.dark a.button.secondary{color:#fff!important}
+.visual-v2 .section.dark :is(a,button):focus-visible{outline-color:#fff}
