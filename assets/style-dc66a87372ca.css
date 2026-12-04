@@ -1,0 +1,10 @@
+/* Homepage-only: single hero infographic and non-personal editorial panel */
+.hero-single-image{width:100%;max-width:1180px;margin:0 auto;border-radius:24px;overflow:hidden;border:1px solid #b4d9dd;box-shadow:0 24px 65px #001d2c60;background:#fff}
+.hero-single-image img{display:block;width:100%;height:auto;object-fit:contain}
+.editorial-section{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:8%}
+.editorial-section p{font-size:1.13rem;line-height:1.7}
+.editorial-card{background:linear-gradient(145deg,#204b57,#1a424e);border:1px solid #48717a;border-radius:22px;padding:38px;box-shadow:0 18px 42px #001c2a33}
+.editorial-card h3{font-size:1.75rem;margin:15px 0}
+.editorial-card .small-label{color:#a8e4d4}
+.editorial-card a{color:#b8e8d8;font-weight:750;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.editorial-section{grid-template-columns:1fr;gap:30px}.hero-single-image{border-radius:15px}.editorial-card{padding:26px}}
