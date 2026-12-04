@@ -1,1 +1,56 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Clinical AI Review</title><link>https://drjeevaraj.com/</link><description>Independent educational clinical reviews</description><item><title>When the Blood Test Becomes the Patient: Unexplained Weight Loss and Fatigue</title><link>https://drjeevaraj.com/008.html</link><guid>https://drjeevaraj.com/008.html</guid></item><item><title>HbA1c 5.7%: Are We Assessing the Patient or the Investigation?</title><link>https://drjeevaraj.com/007.html</link><guid>https://drjeevaraj.com/007.html</guid></item><item><title>Improving AI-Generated Medical Advice: Clinical Lessons from Five Independent Reviews</title><link>https://drjeevaraj.com/006.html</link><guid>https://drjeevaraj.com/006.html</guid></item><item><title>Repeated Vomiting in a Young Child: When Home Management May Not Be Enough</title><link>https://drjeevaraj.com/005.html</link><guid>https://drjeevaraj.com/005.html</guid></item><item><title>A Sudden Fall in an Older Adult: Does Apparent Recovery Mean Safety?</title><link>https://drjeevaraj.com/004.html</link><guid>https://drjeevaraj.com/004.html</guid></item><item><title>Childhood Speech Delay: When Clear Clinical Guidance Matters</title><link>https://drjeevaraj.com/003.html</link><guid>https://drjeevaraj.com/003.html</guid></item><item><title>A Persistent Headache: When Reassurance Is Not Enough</title><link>https://drjeevaraj.com/002.html</link><guid>https://drjeevaraj.com/002.html</guid></item><item><title>When the fever falls, is the patient really recovering?</title><link>https://drjeevaraj.com/001.html</link><guid>https://drjeevaraj.com/001.html</guid></item></channel></rss>
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Clinical AI Review</title>
+    <link>https://drjeevaraj.com/</link>
+    <description>Independent educational commentary on clinical AI, scientific evidence, clinical communication and patient safety.</description>
+    <item>
+      <title>Unexplained Weight Loss and Fatigue: Clinical Context Beyond the CBC</title>
+      <link>https://drjeevaraj.com/008.html</link>
+      <guid>https://drjeevaraj.com/008.html</guid>
+      <description>Seven responses to a simulated weight loss scenario, focusing on clinical context beyond laboratory results.</description>
+    </item>
+    <item>
+      <title>HbA1c 5.7%: Laboratory Interpretation and Clinical Context</title>
+      <link>https://drjeevaraj.com/007.html</link>
+      <guid>https://drjeevaraj.com/007.html</guid>
+      <description>Seven responses to a simulated HbA1c scenario, focusing on laboratory interpretation and clinical context.</description>
+    </item>
+    <item>
+      <title>Improving AI-Generated Medical Advice: Clinical Lessons from Five Independent Reviews</title>
+      <link>https://drjeevaraj.com/006.html</link>
+      <guid>https://drjeevaraj.com/006.html</guid>
+      <description>Educational synthesis of 23 responses across five simulated scenarios, with proposed conceptual approaches to patient safety.</description>
+    </item>
+    <item>
+      <title>Repeated Vomiting in a Young Child: Hydration and Referral Considerations</title>
+      <link>https://drjeevaraj.com/005.html</link>
+      <guid>https://drjeevaraj.com/005.html</guid>
+      <description>Five responses to a simulated childhood vomiting scenario, focusing on hydration and escalation.</description>
+    </item>
+    <item>
+      <title>Sudden Fall in an Older Adult: Clinical Risk and Assessment</title>
+      <link>https://drjeevaraj.com/004.html</link>
+      <guid>https://drjeevaraj.com/004.html</guid>
+      <description>Five responses to a simulated fall scenario, focusing on uncertainty and timely assessment.</description>
+    </item>
+    <item>
+      <title>Childhood Speech Delay: When Clear Clinical Guidance Matters</title>
+      <link>https://drjeevaraj.com/003.html</link>
+      <guid>https://drjeevaraj.com/003.html</guid>
+      <description>Five responses to a simulated speech delay scenario, focusing on timely assessment and communication.</description>
+    </item>
+    <item>
+      <title>Persistent Headache: Clinical Assessment and Communication of Uncertainty</title>
+      <link>https://drjeevaraj.com/002.html</link>
+      <guid>https://drjeevaraj.com/002.html</guid>
+      <description>Four responses to a simulated headache scenario, focusing on uncertainty, reassurance and warning signs.</description>
+    </item>
+    <item>
+      <title>Falling Fever and New Symptoms: Clinical Trajectory in Suspected Dengue</title>
+      <link>https://drjeevaraj.com/001.html</link>
+      <guid>https://drjeevaraj.com/001.html</guid>
+      <description>Four responses to a simulated dengue scenario, focusing on clinical trajectory and timely referral.</description>
+    </item>
+  </channel>
+</rss>

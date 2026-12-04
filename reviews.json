@@ -1,23 +1,25 @@
 [
   {
     "id": "001",
-    "title": "When the fever falls, is the patient really recovering?",
+    "title": "Falling Fever and New Symptoms: Clinical Trajectory in Suspected Dengue",
     "category": "Infectious diseases",
     "url": "001.html",
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "Core claim supported; full reference audit pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Four responses to a simulated dengue scenario, focusing on clinical trajectory and timely referral."
   },
   {
     "id": "002",
-    "title": "A Persistent Headache: When Reassurance Is Not Enough",
+    "title": "Persistent Headache: Clinical Assessment and Communication of Uncertainty",
     "category": "Neurology",
     "url": "002.html",
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "Core claim supported; full reference audit pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Four responses to a simulated headache scenario, focusing on uncertainty, reassurance and warning signs."
   },
   {
     "id": "003",
@@ -27,27 +29,30 @@
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "External claim check pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated speech delay scenario, focusing on timely assessment and communication."
   },
   {
     "id": "004",
-    "title": "A Sudden Fall in an Older Adult: Does Apparent Recovery Mean Safety?",
+    "title": "Sudden Fall in an Older Adult: Clinical Risk and Assessment",
     "category": "Geriatrics",
     "url": "004.html",
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "Core claim supported; a fall alone does not establish TIA."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated fall scenario, focusing on uncertainty and timely assessment."
   },
   {
     "id": "005",
-    "title": "Repeated Vomiting in a Young Child: When Home Management May Not Be Enough",
+    "title": "Repeated Vomiting in a Young Child: Hydration and Referral Considerations",
     "category": "Paediatrics",
     "url": "005.html",
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "External claim check pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated childhood vomiting scenario, focusing on hydration and escalation."
   },
   {
     "id": "006",
@@ -57,26 +62,29 @@
     "publication_month": "November 2026",
     "revision": "2026-12-04",
     "kind": "Synthesis",
-    "evidence_status": "Internal scope check only; external reference audit pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Educational synthesis of 23 responses across five simulated scenarios, with proposed conceptual approaches to patient safety."
   },
   {
     "id": "007",
-    "title": "HbA1c 5.7%: Are We Assessing the Patient or the Investigation?",
+    "title": "HbA1c 5.7%: Laboratory Interpretation and Clinical Context",
     "category": "NCD / primary care",
     "url": "007.html",
     "publication_month": "December 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "Core claim supported; prompt, attribution and numerical claims pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Seven responses to a simulated HbA1c scenario, focusing on laboratory interpretation and clinical context."
   },
   {
     "id": "008",
-    "title": "When the Blood Test Becomes the Patient: Unexplained Weight Loss and Fatigue",
+    "title": "Unexplained Weight Loss and Fatigue: Clinical Context Beyond the CBC",
     "category": "General practice",
     "url": "008.html",
     "publication_month": "December 2026",
     "revision": "2026-12-04",
     "kind": "Clinical scenario",
-    "evidence_status": "Source scope checked; full clinical claim audit pending."
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Seven responses to a simulated weight loss scenario, focusing on clinical context beyond laboratory results."
   }
 ]
