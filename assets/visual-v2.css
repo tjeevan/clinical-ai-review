@@ -5,3 +5,16 @@
 @media(max-width:1000px){.article-v2 .layout>article>.card{padding:clamp(14px,4vw,24px)}.article-v2 .layout>article h1{font-size:clamp(1.65rem,5.5vw,2.2rem)!important}.article-v2 .layout>article{font-size:16px}.article-v2 .cover{max-height:300px}.article-v2 .v2-notice{font-size:.85rem}.article-v2 .mobile-toc a{min-height:44px}.article-v2 .layout>article>.card{scroll-margin-top:90px}}
 @media(max-width:600px){.article-v2 #answers .flow-row{flex-direction:column;display:flex;align-items:stretch}.article-v2 #answers .flow-row .flow-arrow{align-self:center;transform:rotate(90deg)}.article-v2 .more-reviews-grid{grid-template-columns:1fr}.article-v2 .v2-section>h2{align-items:flex-start}.article-v2 .v2-icon{margin-top:.12em}}
 @media print{.visual-v2 .card,.visual-v2 .v2-section,.visual-v2 .v2-article-hero{background:white!important;box-shadow:none!important;color:black!important}.visual-v2 .v2-icon{display:none}}
+
+/* V2.1: explicit foreground/background pairs, overriding legacy dark-hero rules. */
+.visual-v2 :is(.page-hero,.hero,.visual-hero){background:linear-gradient(125deg,#e0f1f3,#f4f8fc)!important;color:#203e4c!important;padding:clamp(32px,5vw,72px) 0!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) h1{color:#103b4b!important;font-size:clamp(2rem,3.8vw,3.65rem)!important;line-height:1.15!important;letter-spacing:-.025em!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) :is(p,.lead,.hero-caption,figcaption){color:#304f5e!important;opacity:1!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) :is(.eyebrow,.kicker,.small-label,h1 em){color:#086561!important;opacity:1!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) a:not(.button){color:#075e5b!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) .button.primary{background:#075e5b!important;color:#fff!important;border-color:#075e5b!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) .button.secondary{background:#fff!important;color:#075e5b!important;border-color:#08736f!important}
+.visual-v2 .footer :is(p,small,span,strong,h2,h3){color:#e8f5f5!important}.visual-v2 .footer a{color:#c2f1e8!important}
+.visual-v2 .section.dark :is(h2,h3,p,li){color:#e8f5f5}.visual-v2 .section.dark :is(.eyebrow,.small-label,a){color:#c2f1e8}
+.visual-v2 .section.dark :is(.card,.feature,.domain,.editorial-card) :is(h2,h3,p,li){color:inherit}
+@media(max-width:600px){.visual-v2 :is(.page-hero,.hero,.visual-hero) h1{font-size:clamp(1.85rem,7vw,2.5rem)!important}.visual-v2 :is(.page-hero,.hero,.visual-hero){padding:32px 0!important}}
