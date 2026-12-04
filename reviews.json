@@ -13,7 +13,9 @@
     "related_ids": [
       "005",
       "004"
-    ]
+    ],
+    "response_count": 4,
+    "scenario_id": "001"
   },
   {
     "id": "002",
@@ -29,7 +31,9 @@
     "related_ids": [
       "004",
       "003"
-    ]
+    ],
+    "response_count": 4,
+    "scenario_id": "002"
   },
   {
     "id": "003",
@@ -45,7 +49,9 @@
     "related_ids": [
       "005",
       "002"
-    ]
+    ],
+    "response_count": 5,
+    "scenario_id": "003"
   },
   {
     "id": "004",
@@ -61,7 +67,9 @@
     "related_ids": [
       "002",
       "001"
-    ]
+    ],
+    "response_count": 5,
+    "scenario_id": "004"
   },
   {
     "id": "005",
@@ -77,7 +85,9 @@
     "related_ids": [
       "003",
       "001"
-    ]
+    ],
+    "response_count": 5,
+    "scenario_id": "005"
   },
   {
     "id": "006",
@@ -93,7 +103,9 @@
     "related_ids": [
       "001",
       "007"
-    ]
+    ],
+    "response_count": 0,
+    "scenario_id": null
   },
   {
     "id": "007",
@@ -109,7 +121,9 @@
     "related_ids": [
       "008",
       "006"
-    ]
+    ],
+    "response_count": 7,
+    "scenario_id": "007"
   },
   {
     "id": "008",
@@ -125,6 +139,8 @@
     "related_ids": [
       "007",
       "004"
-    ]
+    ],
+    "response_count": 7,
+    "scenario_id": "008"
   }
 ]
