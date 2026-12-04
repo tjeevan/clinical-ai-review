@@ -18,3 +18,11 @@
 .visual-v2 .section.dark :is(h2,h3,p,li){color:#e8f5f5}.visual-v2 .section.dark :is(.eyebrow,.small-label,a){color:#c2f1e8}
 .visual-v2 .section.dark :is(.card,.feature,.domain,.editorial-card) :is(h2,h3,p,li){color:inherit}
 @media(max-width:600px){.visual-v2 :is(.page-hero,.hero,.visual-hero) h1{font-size:clamp(1.85rem,7vw,2.5rem)!important}.visual-v2 :is(.page-hero,.hero,.visual-hero){padding:32px 0!important}}
+
+/* V2.2 — contrast and responsive hierarchy */
+.visual-v2 :is(.page-hero,.hero,.visual-hero) :is(h1,h2,h3){color:#103b4b!important;opacity:1!important;text-shadow:none!important}
+.visual-v2 .page-hero h1{font-size:clamp(1.85rem,3.55vw,3.25rem)!important;line-height:1.16!important;text-wrap:balance}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) :is(p.eyebrow,p.kicker,.small-label){color:#075e5b!important;opacity:1!important}
+.visual-v2 :is(.page-hero,.hero,.visual-hero) :is(p:not(.eyebrow):not(.kicker),.lead){color:#304f5e!important;opacity:1!important}
+.visual-v2 .section.dark :is(.card,.feature,.domain,.editorial-card) :is(h2,h3,p,li){color:#173846!important}
+@media(max-width:760px){.visual-v2 .page-hero h1{font-size:clamp(1.85rem,7vw,2.55rem)!important}}
