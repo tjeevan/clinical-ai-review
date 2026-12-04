@@ -1,0 +1,82 @@
+[
+  {
+    "id": "001",
+    "title": "When the fever falls, is the patient really recovering?",
+    "category": "Infectious diseases",
+    "url": "001.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Core claim supported; full reference audit pending."
+  },
+  {
+    "id": "002",
+    "title": "A Persistent Headache: When Reassurance Is Not Enough",
+    "category": "Neurology",
+    "url": "002.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Core claim supported; full reference audit pending."
+  },
+  {
+    "id": "003",
+    "title": "Childhood Speech Delay: When Clear Clinical Guidance Matters",
+    "category": "Paediatrics",
+    "url": "003.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "External claim check pending."
+  },
+  {
+    "id": "004",
+    "title": "A Sudden Fall in an Older Adult: Does Apparent Recovery Mean Safety?",
+    "category": "Geriatrics",
+    "url": "004.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Core claim supported; a fall alone does not establish TIA."
+  },
+  {
+    "id": "005",
+    "title": "Repeated Vomiting in a Young Child: When Home Management May Not Be Enough",
+    "category": "Paediatrics",
+    "url": "005.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "External claim check pending."
+  },
+  {
+    "id": "006",
+    "title": "Improving AI-Generated Medical Advice: Clinical Lessons from Five Independent Reviews",
+    "category": "Synthesis",
+    "url": "006.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Synthesis",
+    "evidence_status": "Internal scope check only; external reference audit pending."
+  },
+  {
+    "id": "007",
+    "title": "HbA1c 5.7%: Are We Assessing the Patient or the Investigation?",
+    "category": "NCD / primary care",
+    "url": "007.html",
+    "publication_month": "December 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Core claim supported; prompt, attribution and numerical claims pending."
+  },
+  {
+    "id": "008",
+    "title": "When the Blood Test Becomes the Patient: Unexplained Weight Loss and Fatigue",
+    "category": "General practice",
+    "url": "008.html",
+    "publication_month": "December 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Source scope checked; full clinical claim audit pending."
+  }
+]

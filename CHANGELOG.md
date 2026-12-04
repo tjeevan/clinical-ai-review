@@ -1,0 +1,7 @@
+# Revision 1.1 — 4 December 2026
+- Shared responsive navigation, header/footer and JavaScript; extracted original styles into deduplicated external files, with shared responsive overrides. Original page-specific styles retained.
+- Author name standardized to Dr T. Jeevaraaj, linked from all eight reviews; About states 19 years of clinical experience as supplied by author.
+- Evidence status made prominent; limited source checks for 001, 002, 004, 007 and source scope for 008. Full reference and author approval remain pending for all reviews. No missing transcripts invented. 007 prompt/AI 5 attribution and 008 six excerpts remain unresolved.
+- Added claim-level check table, revision metadata, article takeaway, mobile contents, table scrolling, pagination, search/category filters, JSON index, descriptive library counts, print CSS, RSS and sitemap.
+- Embedded hero extracted, PNG banner replaced by WebP; original assets retained. The hero artwork itself still contains plural experts wording and requires replacement artwork. Analytics disabled pending privacy review; original site branding and medical response text retained.
+- Static local link checks and JavaScript syntax check performed. Chromium browser navigation blocked by environment administrator; real responsive rendering, accessibility compliance, performance and external link verification remain pending. No live deployment performed.
